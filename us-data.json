@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 05:13",
+ "updated": "2026-12-04 18:51",
  "source": "US StockRadar v1.1",
  "market_date": "2026-12-03",
  "count": 28,
@@ -9,7 +9,7 @@
    "name": "JPMorgan",
    "sector": "金融",
    "theme": "金融龍頭",
-   "price": 320.95,
+   "price": 320.91,
    "price_date": "2026-12-03",
    "sha_signal": "SELL",
    "n_stage": "右腳即將形成★",
@@ -23,13 +23,13 @@
    "techScore": 16,
    "fundScore": 5,
    "chipsScore": 15,
-   "volScore": 15,
-   "compositeScore": 51,
+   "volScore": 8,
+   "compositeScore": 44,
    "tier": "觀察層-右腳成形中",
    "techDetail": "N理論右腳區",
    "fundDetail": "營收YoY 10%(低於門檻)",
    "chipsDetail": "空單佔比 0.9%(低)、機構持股 76%",
-   "volDetail": "日均額 2280M、回檔量縮(沉澱)",
+   "volDetail": "日均額 2310M",
    "status": "OK"
   },
   {
@@ -37,7 +37,7 @@
    "name": "Eli Lilly",
    "sector": "醫療/生技",
    "theme": "GLP-1",
-   "price": 1390.82,
+   "price": 1390.95,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "回檔過深-結構弱",
@@ -57,7 +57,7 @@
    "techDetail": "SHA=BUY、BB收斂",
    "fundDetail": "營收YoY 39%、EPS成長 16%、毛利率 84%",
    "chipsDetail": "空單佔比 0.8%(低)、機構持股 86%",
-   "volDetail": "日均額 4368M",
+   "volDetail": "日均額 4411M",
    "status": "OK"
   },
   {
@@ -85,7 +85,7 @@
    "techDetail": "SHA=BUY、N結構完整整理中、站上MA20",
    "fundDetail": "營收YoY 11%(低於門檻)、EPS成長 15%",
    "chipsDetail": "空單佔比 1.5%(低)、機構持股 76%",
-   "volDetail": "日均額 695M",
+   "volDetail": "日均額 711M",
    "status": "OK"
   },
   {
@@ -113,7 +113,7 @@
    "techDetail": "SHA=BUY、站上MA20",
    "fundDetail": "營收YoY 28%、毛利率 75%",
    "chipsDetail": "空單佔比 2.2%(低)、機構持股 78%",
-   "volDetail": "日均額 2926M",
+   "volDetail": "日均額 2953M",
    "status": "OK"
   },
   {
@@ -121,7 +121,7 @@
    "name": "Everpure",
    "sector": "AI/科技",
    "theme": "企業儲存",
-   "price": 119.39,
+   "price": 119.32,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -141,7 +141,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 51%、EPS成長 81%、毛利率 69%",
    "chipsDetail": "空單佔比 3.5%、機構持股 88%",
-   "volDetail": "日均額 384M、回檔量縮(沉澱)",
+   "volDetail": "日均額 387M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -149,7 +149,7 @@
    "name": "Coherent Corp",
    "sector": "AI/科技",
    "theme": "光通訊",
-   "price": 270.12,
+   "price": 270.04,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -169,7 +169,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 50%、EPS成長 60%、毛利率 38%",
    "chipsDetail": "空單佔比 6.0%、機構持股 88%",
-   "volDetail": "日均額 2267M、回檔量縮(沉澱)",
+   "volDetail": "日均額 2275M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -177,7 +177,7 @@
    "name": "RTX Corp",
    "sector": "國防/航太",
    "theme": "國防",
-   "price": 205.42,
+   "price": 205.49,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -197,7 +197,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、BB收斂、站上MA20",
    "fundDetail": "營收YoY 11%(低於門檻)、EPS成長 34%",
    "chipsDetail": "空單佔比 1.1%(低)、機構持股 83%",
-   "volDetail": "日均額 843M、回檔量縮(沉澱)",
+   "volDetail": "日均額 859M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -225,7 +225,7 @@
    "techDetail": "⚠N結構失效",
    "fundDetail": "營收YoY 103%、EPS成長 108%、毛利率 75%",
    "chipsDetail": "空單佔比 1.3%(低)、機構持股 72%",
-   "volDetail": "日均額 60072M、回檔量縮(沉澱)",
+   "volDetail": "日均額 60141M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -253,7 +253,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 86%、EPS成長 215%、毛利率 76%",
    "chipsDetail": "空單佔比 1.2%(低)、機構持股 80%",
-   "volDetail": "日均額 10454M、回檔量縮(沉澱)",
+   "volDetail": "日均額 10487M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -281,7 +281,7 @@
    "techDetail": "⚠N結構失效",
    "fundDetail": "營收YoY 53%、EPS成長 43%、毛利率 50%",
    "chipsDetail": "空單佔比 2.1%(低)、機構持股 85%",
-   "volDetail": "日均額 3086M、回檔量縮(沉澱)",
+   "volDetail": "日均額 3103M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -309,7 +309,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 54%、EPS成長 77%、毛利率 51%",
    "chipsDetail": "空單佔比 2.4%(低)、機構持股 89%",
-   "volDetail": "日均額 2916M、回檔量縮(沉澱)",
+   "volDetail": "日均額 2936M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -337,7 +337,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 29%、EPS成長 39%、毛利率 61%",
    "chipsDetail": "空單佔比 1.8%(低)、機構持股 92%",
-   "volDetail": "日均額 2071M、回檔量縮(沉澱)",
+   "volDetail": "日均額 2075M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -365,7 +365,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 18%、EPS成長 56%、毛利率 36%",
    "chipsDetail": "空單佔比 2.7%(低)、機構持股 73%",
-   "volDetail": "日均額 1043M、回檔量縮(沉澱)",
+   "volDetail": "日均額 1050M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -373,7 +373,7 @@
    "name": "Arista Networks",
    "sector": "AI/科技",
    "theme": "網通",
-   "price": 201.12,
+   "price": 201.15,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -393,7 +393,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 58%、EPS成長 82%、毛利率 63%",
    "chipsDetail": "空單佔比 1.6%(低)、機構持股 73%",
-   "volDetail": "日均額 1646M",
+   "volDetail": "日均額 1676M",
    "status": "OK"
   },
   {
@@ -401,7 +401,7 @@
    "name": "Amphenol",
    "sector": "AI/科技",
    "theme": "連接器",
-   "price": 82.1,
+   "price": 82.08,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -421,7 +421,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 65%、EPS成長 61%、毛利率 39%",
    "chipsDetail": "空單佔比 1.2%(低)、機構持股 97%",
-   "volDetail": "日均額 1205M",
+   "volDetail": "日均額 1217M",
    "status": "OK"
   },
   {
@@ -449,7 +449,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 39%、EPS成長 21%、毛利率 69%",
    "chipsDetail": "空單佔比 2.5%(低)、機構持股 84%",
-   "volDetail": "日均額 3229M",
+   "volDetail": "日均額 3283M",
    "status": "OK"
   },
   {
@@ -477,7 +477,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 24%、EPS成長 58%、毛利率 64%",
    "chipsDetail": "空單佔比 1.7%(低)、機構持股 83%",
-   "volDetail": "日均額 2321M",
+   "volDetail": "日均額 2335M",
    "status": "OK"
   },
   {
@@ -485,7 +485,7 @@
    "name": "Vertiv",
    "sector": "AI/科技",
    "theme": "AI電力/散熱",
-   "price": 205.57,
+   "price": 205.54,
    "price_date": "2026-12-03",
    "sha_signal": "SELL",
    "n_stage": "破A點-結構失效(空頭)",
@@ -505,7 +505,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 61%、EPS成長 91%、毛利率 38%",
    "chipsDetail": "空單佔比 3.2%、機構持股 84%",
-   "volDetail": "日均額 1369M、回檔量縮(沉澱)",
+   "volDetail": "日均額 1377M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -513,7 +513,7 @@
    "name": "Vistra",
    "sector": "能源/核能",
    "theme": "AI電力",
-   "price": 133.76,
+   "price": 133.72,
    "price_date": "2026-12-03",
    "sha_signal": "SELL",
    "n_stage": "破A點-結構失效(空頭)",
@@ -533,7 +533,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 28%、EPS成長 85%、毛利率 42%",
    "chipsDetail": "空單佔比 3.2%、機構持股 88%",
-   "volDetail": "日均額 686M、回檔量縮(沉澱)",
+   "volDetail": "日均額 691M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -561,7 +561,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 56%、EPS成長 51%、毛利率 53%",
    "chipsDetail": "空單佔比 4.9%、機構持股 89%",
-   "volDetail": "日均額 2314M",
+   "volDetail": "日均額 2318M",
    "status": "OK"
   },
   {
@@ -589,7 +589,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 379%、EPS成長 1060%、毛利率 81%",
    "chipsDetail": "空單佔比 2.1%(低)、機構持股 70%",
-   "volDetail": "日均額 26848M",
+   "volDetail": "日均額 26881M",
    "status": "OK"
   },
   {
@@ -617,35 +617,7 @@
    "techDetail": "⚠N結構失效",
    "fundDetail": "營收YoY 19%、EPS成長 32%、毛利率 68%",
    "chipsDetail": "空單佔比 0.9%(低)、機構持股 77%",
-   "volDetail": "日均額 14174M",
-   "status": "OK"
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "sector": "AI/科技",
-   "theme": "雲端",
-   "price": 107.68,
-   "price_date": "2026-12-03",
-   "sha_signal": "SELL",
-   "n_stage": "破A點-結構失效(空頭)",
-   "A": 177.52,
-   "B": 248.46,
-   "C": 99.34,
-   "n_target": null,
-   "dist_to_C_pct": null,
-   "bb_width_pctile": 52.0,
-   "new_high_60d": false,
-   "techScore": 0,
-   "fundScore": 30,
-   "chipsScore": 7,
-   "volScore": 15,
-   "compositeScore": 52,
-   "tier": "排除-空頭結構",
-   "techDetail": "⚠N結構失效",
-   "fundDetail": "營收YoY 30%、EPS成長 55%、毛利率 64%",
-   "chipsDetail": "空單佔比 2.7%(低)",
-   "volDetail": "日均額 3427M、回檔量縮(沉澱)",
+   "volDetail": "日均額 14210M",
    "status": "OK"
   },
   {
@@ -653,7 +625,7 @@
    "name": "TE Connectivity",
    "sector": "AI/科技",
    "theme": "連接器",
-   "price": 216.46,
+   "price": 216.41,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -673,7 +645,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 12%(低於門檻)、EPS成長 39%、毛利率 36%",
    "chipsDetail": "空單佔比 2.2%(低)、機構持股 100%",
-   "volDetail": "日均額 428M",
+   "volDetail": "日均額 431M",
    "status": "OK"
   },
   {
@@ -701,7 +673,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 45%、EPS成長 74%",
    "chipsDetail": "空單佔比 3.8%、機構持股 85%",
-   "volDetail": "日均額 1022M、回檔量縮(沉澱)",
+   "volDetail": "日均額 1024M、回檔量縮(沉澱)",
    "status": "OK"
   },
   {
@@ -709,7 +681,7 @@
    "name": "Hewlett Packard Enterprise",
    "sector": "AI/科技",
    "theme": "AI伺服器",
-   "price": 48.02,
+   "price": 48.01,
    "price_date": "2026-12-03",
    "sha_signal": "SELL",
    "n_stage": "破A點-結構失效(空頭)",
@@ -729,7 +701,7 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 50%、EPS成長 1047%、毛利率 38%",
    "chipsDetail": "空單佔比 4.1%、機構持股 90%",
-   "volDetail": "日均額 906M",
+   "volDetail": "日均額 913M",
    "status": "OK"
   },
   {
@@ -737,7 +709,7 @@
    "name": "Eaton",
    "sector": "能源/核能",
    "theme": "AI電力基礎設施",
-   "price": 356.04,
+   "price": 356.01,
    "price_date": "2026-12-03",
    "sha_signal": "SELL",
    "n_stage": "破A點-結構失效(空頭)",
@@ -757,7 +729,35 @@
    "techDetail": "⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 28%、毛利率 35%",
    "chipsDetail": "空單佔比 2.2%(低)、機構持股 88%",
-   "volDetail": "日均額 1056M、回檔量縮(沉澱)",
+   "volDetail": "日均額 1065M、回檔量縮(沉澱)",
+   "status": "OK"
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "sector": "AI/科技",
+   "theme": "雲端",
+   "price": 107.69,
+   "price_date": "2026-12-03",
+   "sha_signal": "SELL",
+   "n_stage": "破A點-結構失效(空頭)",
+   "A": 177.52,
+   "B": 248.46,
+   "C": 99.34,
+   "n_target": null,
+   "dist_to_C_pct": null,
+   "bb_width_pctile": 52.0,
+   "new_high_60d": false,
+   "techScore": 0,
+   "fundScore": 30,
+   "chipsScore": 7,
+   "volScore": 8,
+   "compositeScore": 45,
+   "tier": "排除-空頭結構",
+   "techDetail": "⚠N結構失效",
+   "fundDetail": "營收YoY 30%、EPS成長 55%、毛利率 64%",
+   "chipsDetail": "空單佔比 2.7%(低)",
+   "volDetail": "日均額 3441M",
    "status": "OK"
   },
   {
@@ -765,7 +765,7 @@
    "name": "Bloom Energy Corporation",
    "sector": "能源/核能",
    "theme": "AI電力基礎設施",
-   "price": 227.32,
+   "price": 227.18,
    "price_date": "2026-12-03",
    "sha_signal": "BUY",
    "n_stage": "破A點-結構失效(空頭)",
@@ -785,7 +785,7 @@
    "techDetail": "SHA=BUY、⚠N結構失效、站上MA20",
    "fundDetail": "營收YoY 138%、毛利率 32%",
    "chipsDetail": "空單佔比 8.0%、機構持股 82%",
-   "volDetail": "日均額 3567M",
+   "volDetail": "日均額 3576M",
    "status": "OK"
   }
  ]
