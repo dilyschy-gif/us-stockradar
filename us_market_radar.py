@@ -629,7 +629,7 @@ def render_html(data: dict) -> str:
 </head>
 <body><main class='wrap'>
   <div class='top'><div><h1>美股市場熱度雷達</h1><div class='subtitle'>US StockRadar · 熱度與進場準備度分開判讀</div></div><div class='muted'>頁面產生：{esc(generated)}<br>行情日期：{source_market_date}<br>選股資料：{source_updated}</div></div>
-  <nav class='nav'><a href='https://dilyschy-gif.github.io/market-radar/'>台股雷達</a><a class='active' href='https://dilyschy-gif.github.io/us-stockradar/'>美股雷達</a></nav>
+  <nav class='nav'><a class='active' href='https://dilyschy-gif.github.io/us-stockradar/'>美股雷達</a></nav>
   {''.join(banners)}
   <section class='headline'>{esc(data['headline'])}</section>
   <section class='metrics'>
