@@ -6,9 +6,6 @@
 ## 線上頁面
 
 - 美股雷達：<https://dilyschy-gif.github.io/us-stockradar/>
-- 台股雷達：<https://dilyschy-gif.github.io/market-radar/>
-
-兩個網站保留獨立資料管線，頁首可互相切換，不會因其中一個市場的排程失敗而拖累另一個。
 
 ## 資料流程
 
